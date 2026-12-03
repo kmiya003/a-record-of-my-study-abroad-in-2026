@@ -1,0 +1,413 @@
+/*Congrats you have no errors, nice work!*/
+/* comment */
+
+/* Base Styles */
+body {
+	color: #014e5f; /* color propety for text */
+	background: #ffffff;
+}
+
+/* Typography */
+h2 {
+	color: white;
+}
+
+h3 {
+	color: #014e5f;
+	font-size: 35px;
+	text-align: left !important;
+	text-decoration: none;
+	margin-top: 10px !important;
+	font-weight: bold;
+}
+
+p {
+	color: #014e5f;
+}
+
+/* Header & Nav */
+header {
+	position: relative;
+	z-index: 1000;
+	background-color: #014e5f;
+	background-image: url('images/airport.jpg');
+	background-size: cover;
+	background-position: center 60%;
+}
+
+/* Nav bar */
+header nav.travel-nav ul {
+	background-color: #006e87;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+header nav.travel-nav ul li {
+	display: block;
+	margin-right: 0;
+}
+
+/* Travel Cities button */
+header nav.travel-nav ul li a,
+header nav.travel-nav ul li .subnavbtn {
+	display: block;
+	color: white;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-decoration: none;
+	padding: 10px 20px;
+	font-size: inherit;
+	font-family: inherit;
+	line-height: inherit;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+header nav.travel-nav ul li a:hover,
+header nav.travel-nav ul li.subnav:hover .subnavbtn {
+	text-decoration: none;
+	background-color: #014e5f;
+}
+
+/* subnav */
+header nav.travel-nav ul li.subnav {
+	position: relative;
+}
+
+header nav.travel-nav ul li.subnav .subnav-content {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 350px;
+	background-color: #014e5f;
+	padding: 12px;
+	border-radius: 0 0 8px 8px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+	z-index: 9999;
+}
+
+header nav.travel-nav ul li.subnav .subnav-content a {
+	display: block;
+	color: white;
+	font-weight: bold;
+	letter-spacing: 1px;
+	font-size: 16px;
+	padding: 8px 12px;
+	text-align: left;
+	text-decoration: none;
+	border-radius: 4px;
+}
+
+header nav.travel-nav ul li.subnav .subnav-content a:hover {
+	background-color: #008ca8;
+	text-decoration: none;
+}
+
+header nav.travel-nav ul li.subnav:hover .subnav-content {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	grid-template-rows: repeat(4, auto);
+	grid-auto-flow: column;
+	gap: 4px 12px;
+}
+
+/* Main Content */
+#homepageContent {
+	width: 94%;
+	max-width: 1650px;
+	padding: 60px 0;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 80px; 
+}
+
+/* Introduction to the city	 */
+.photo-item {
+	display: flex;
+	align-items: center; 
+	gap: 60px; 
+	padding: 50px 40px; 
+	border-radius: 16px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.photo-item img.figImg {
+	width: 50%; 
+	max-width: 480px;
+	height: auto; 
+	display: block;
+	margin: 0 auto; 
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.photo-item figcaption {
+	width: 50%;
+	text-align: left; 
+	box-sizing: border-box;
+}
+
+.photo-item h3 {
+	font-size: 40px;
+	margin-bottom: 10px;
+}
+
+.photo-item p {
+	font-size: 20px; 
+	line-height: 1.7; 
+	margin-bottom: 14px; 
+}
+
+/* sightseeing spots */
+.spot-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 30px;
+	width: 100%;
+	padding: 0 40px;
+	box-sizing: border-box;
+}
+
+.spot-card {
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	overflow: hidden;
+	text-decoration: none;
+	color: inherit;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.spot-card.is-link:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.spot-card img {
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+}
+
+.spot-body {
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+.spot-body h3 {
+	margin: 0 0 8px 0;
+	font-size: 26px;
+}
+
+.spot-body p {
+	margin: 0;
+	font-size: 17px;
+	color: #555;
+	line-height: 1.5;
+	flex-grow: 1;
+}
+
+.learn-more {
+	margin-top: 20px;
+	font-size: 15px;
+	font-weight: bold;
+	color: #0066cc;
+	display: inline-block;
+}
+
+/* Footer */
+footer {
+	background-color: #006e87;
+}
+
+/* Portland */
+.spot-grid.two-col {
+	grid-template-columns: repeat(2, 1fr);
+	align-items: stretch;
+}
+
+/* bookstore */
+.spot-grid.two-col .spot-card:first-child {
+	display: grid;
+	grid-template-rows: 6.5fr 3.5fr;
+}
+
+.spot-grid.two-col .spot-card:first-child .card-dual-img {
+	display: flex;
+	gap: 4px;
+	width: 100%;
+	height: 100%;
+}
+
+.spot-grid.two-col .spot-card:first-child .card-dual-img img {
+	width: 50%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.spot-grid.two-col .spot-card:first-child .spot-body {
+	justify-content: center;
+	padding: 25px 30px;
+}
+
+/* rose garden */
+.spot-grid.two-col .spot-card > img {
+	height: 300px;
+}
+
+.mini-flower-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 10px;
+	margin-top: 16px;
+	margin-bottom: 24px;
+}
+
+.mini-flower-grid img {
+	width: 100%;
+	height: 130px;
+	object-fit: cover;
+	border-radius: 6px;
+}
+
+/* -- Amtrak -- */
+/* Main Content */
+#homepageContent1 {
+	width: 90%;
+	max-width: 1450px;
+	padding: 3% 0;
+	margin: 30px auto;
+	text-align: center;
+}
+
+#homepageContent1 h3:not(.no-section-margin) {
+	margin-top: 2.5em;
+	margin-bottom: 1.5em;
+	text-align: center !important;
+}
+
+#homepageContent1 h3.no-section-margin {
+	text-decoration: underline;
+}
+
+/* Video Section */
+.main-video-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 40px;
+	width: 100%;
+	margin: 0 0 50px 0;
+	padding-left: 25px;
+	box-sizing: border-box;
+}
+
+.main-video-wrapper video {
+	width: 47.5%;
+	max-width: 700px;
+	flex-shrink: 0;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.video-caption {
+	flex-grow: 1;
+	text-align: left;
+	padding-left: 20px;
+	box-sizing: border-box;
+}
+
+.video-caption h3 {
+	margin-top: 0;
+	margin-bottom: 15px;
+	text-align: left !important;
+	white-space: nowrap;
+}
+
+.video-caption p {
+	text-align: left;
+	margin-bottom: 10px;
+	font-size: 1.15rem;
+	line-height: 1.6;
+}
+
+/* Galleries */
+.gallery-container {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 35px;
+	margin-bottom: 60px;
+}
+
+figure.Amtrak {
+	width: calc(33.333% - 25px);
+	max-width: 430px;
+	margin: 0;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+img.figImg1 {
+	width: 100%;
+	aspect-ratio: 16/9;
+	object-fit: cover;
+	border-radius: 6px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+figure.Amtrak p, figure.Amtrak figcaption {
+	font-size: 1.05rem;
+	line-height: 1.4;
+	margin-top: 10px;
+	text-align: center;
+}
+
+/* subvideo */
+.video-grid-container {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 35px;
+}
+
+.video-card {
+	width: calc(33.333% - 25px);
+	max-width: 1450px;
+	margin-bottom: 20px;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+.video-card video {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.video-caption-center {
+	text-align: center;
+	margin-top: 12px;
+}
+
+.video-caption-center p {
+	text-align: center; 
+	font-size: 1.05rem;
+	margin: 0;
+}

@@ -1,0 +1,594 @@
+/*Congrats you have no errors, nice work!*/
+/* comment */
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* -- start editing here -- */
+/* Base Styles */
+
+body {
+	color: rgb(25,40,65); /* color propety for text */
+	background: #E4F8FE; /* color propety for space */
+	font-family: Georgia, serif;
+	font-size: 20px;
+	margin: 0;
+	padding:0;
+}
+
+@font-face {
+	font-family: 'Handwriting';
+	src: url('CaveatVariableFont_wght.ttf') format('truetype');
+}
+
+/* Typography */
+h1 {
+	color: white;
+	text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+	background-color: transparent;
+	font-family: 'Playfair Display', Georgia, serif;
+	font-size: 55px;
+	font-weight: bold;
+	text-transform: uppercase;
+	padding-left: 30px;
+	padding-top: 20px;
+	margin: 0;
+}
+
+h2 {
+	font-family: 'Handwriting', 'Caveat', cursive;
+	font-size: 32px;
+	font-weight: bold;
+	text-transform: capitalize;
+	color: #2b4c7e;
+	margin: 0;
+}
+
+h3 {
+	color: rgb(15,45,90);
+	font-family: 'Playfair Display', Georgia, serif;
+	font-size: 38px;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+h4{
+	color: rgb(25,40,65);
+	font-family: Georgia, serif;
+	font-size: 22px;
+	font-weight: bold;	 
+ }
+
+p {
+	color: rgb(25,40,65);
+	font-family: Georgia, serif;
+	font-size: 16.5px;
+	font-weight: normal;
+}
+
+/* Header & Nav */
+header {
+	width: 100%;
+	height: 380px;
+	overflow: visible;
+	background-color: rgb(135,206,250);
+	background-image: url('images/logo3.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	margin: 0px;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.overlay {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding-top: 20px;
+	box-sizing: border-box;
+}
+
+.earthImg {
+	width: 150px;
+	height: 150px;
+	object-fit: cover;
+	border-radius: 60%;
+	margin-left: 200px;
+	margin-top: 30px;
+}
+
+header h1, h2 {
+	text-align: left;
+	margin-left: 80px;
+	margin-top: 35px;
+	letter-spacing: 3px;
+}
+
+nav{
+	margin: 0;
+	width: 100%;
+}
+
+nav ul {
+	background-color: rgb(15,45,90);
+	padding: 10px;
+	text-align:center;
+	margin: 0;
+	list-style-type: none;
+}
+
+nav ul li {
+	display: inline;
+	margin-right: 20px;
+}
+
+nav ul li a {
+	color: white;
+	font-weight: bold;
+	text-decoration: none;
+	letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+	text-decoration: underline;
+}
+
+/* Map-Galleries */
+.gallery-map-section {
+	max-width: 1600px;
+	width: 100%;
+	margin: 40px auto;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.gallery-map-section h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 38px;
+    color: rgb(15,45,90);
+    margin-bottom: 50px;
+    text-align: center;
+	font-weight: bold;
+	text-decoration: underline;
+
+}
+
+.map-flex-container {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 40px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.map-list-block {
+	flex: 0 0 220px;
+	display: flex;
+	flex-direction: column;
+}
+
+.left-list, .right-list {
+	align-items: center;
+}
+
+.map-image-block {
+	flex: 0 0 680px;
+	max-width: 680px;
+	min-width: 0;
+}
+
+.map-image-block img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 8px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.map-list-block .city-link-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	width: 100%;
+}
+
+.map-list-block .city-link-list li {
+	margin-bottom: 15px;
+}
+
+.map-list-block .city-link-list a {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-family: Georgia, serif;
+	font-size: 17px;
+	color: #0f2d5a;
+	text-decoration: none;
+	padding: 10px 16px;
+	background-color: #ffffff;
+	border: 1px solid #e0e0e0;
+	border-radius: 10px;
+	transition: all 0.25s ease;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    width: 100%;
+	box-sizing: border-box;
+}
+
+.map-list-block .city-link-list .city-name {
+	flex: 1;
+	text-align: center;
+}
+
+.map-list-block .city-link-list .arrow {
+	color: #3E3E3E;
+	width: 20px;
+	text-align: center;
+	transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.map-list-block .city-link-list a:hover {
+	background-color: #f4fbff;
+	border-color: #87cefa;
+	color: #004085;
+	box-shadow: 0 4px 12px rgba(135, 206, 250, 0.25);
+}
+
+.left-list .city-link-list a:hover {
+	transform: translateX(-4px);
+}
+
+.left-list .city-link-list a:hover .arrow {
+	transform: translateX(-3px);
+	color: #004085;
+}
+
+.right-list .city-link-list a:hover {
+	transform: translateX(4px);
+}
+
+.right-list .city-link-list a:hover .arrow {
+	transform: translateX(3px);
+	color: #004085;
+}
+
+/* Main Content */
+#homepageContent {
+	width: 93%;
+	padding: 1%;
+	margin: 0 auto;
+	text-align: left;
+}
+
+#homepageContent h3 {
+	text-align: center;
+}
+
+#homepageContent h3:not(.no-section-margin) {
+	margin-top: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+#homepageContent a {
+	color: rgb(0,119,182);
+	font-weight: bold;
+}
+
+/* Travel Notes */
+.travel-scroll-container {
+	display: flex;
+	gap: 20px;
+	overflow-x: auto;
+	width: 100%;
+	max-width: 750px;
+	margin: 30px auto;
+	padding: 10px 10px 20px 10px;
+	scroll-snap-type: x mandatory;
+	box-sizing: border-box;
+}
+
+.travel-card-item {
+	flex: 0 0 100%;
+	height: 430px;
+	scroll-snap-align: center;
+}
+
+.travel-note-img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	border-radius: 8px;
+	box-shadow: none;
+}
+
+/* About Me Section */
+#homepageContent figure.about-figure {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 40px;
+	max-width: 1600px;
+	width: 100%;
+	margin: 30px auto;
+	padding-left: 0 20px;
+	box-sizing: border-box;
+}
+
+#homepageContent figure.about-figure img.figImg {
+	width: 50%;
+	max-width: 400px;
+	height: 460px;
+	object-fit: cover;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+#homepageContent figure.about-figure figcaption {
+	width: 50%;
+	max-width: 460px;
+	text-align: left;
+	padding: 0;
+}
+
+#homepageContent figure.about-figure figcaption p {
+	font-size: 20px;
+	text-align: left;
+	margin-left: 0;
+	margin-right: 0;
+	padding-left: 0;
+	margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+	text-align: center;
+	padding: 20px 0;
+	background-color: #0f2d5a;
+	color: white;
+	font-family: Georgia, serif;
+	font-size: 14px;
+	margin-top: 40px;
+}
+
+footer p {
+	color: white;
+	margin: 0;
+}
+
+.center{
+	text-align: center;
+	margin: 0px auto;
+}
+
+footer form {
+	background-color: #ffffff;
+	border: 1px solid #cccccc;
+	border-radius: 8px;
+	padding: 20px;
+	max-width: 600px;
+	margin: 20px auto;
+	font-family: Georgia, serif;
+	color: #333333;
+	font-size: 14px;
+}
+
+form h4, footer form h4 {
+	text-align: center;
+	margin: 0 0 15px 0;
+	font-size: 16px;
+	color: #0f2d5a;
+}
+
+footer .form-container {
+	display: flex;
+	gap:20px;
+	align-items: flex-start;
+}
+
+footer .form-left {
+	flex:1;
+}
+
+footer .form-right {
+	flex: 1;
+}
+
+footer form label {
+	display: block;
+	font-size: 12px;
+	font-weight: bold;
+	margin-bottom: 3px;
+	color: #555555;
+	text-align: left;
+}
+
+footer form input[type="text"] {
+	width: 100%;
+	padding: 6px 8px;
+	margin-top: 5px;
+	margin-bottom: 12px;
+	border: 1px solid #cccccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+	font-size: 13px;
+}
+
+footer form textarea {
+	width: 100%;
+	height: 82px;
+	padding: 6px 8px;
+	border: 1px solid #cccccc;
+	border-radius: 4px;
+	font-size: 13px;
+	box-sizing: border-box;
+	resize: none;
+	margin-bottom: 8px;
+}
+
+footer form input[type="submit"] {
+	width: 100%;
+	padding: 7px;
+	background-color: #0f2d5a;
+	color: #ffffff;
+	border: none;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+}
+
+footer form input[type="submit"]:hover {
+	background-color: #1a437e;
+}
+
+/* Button */
+html {
+	scroll-behavior: smooth;
+}
+
+.back-to-top {
+	position: fixed;
+	bottom: 30px;
+	right: 12px;
+	width: 50px;
+	height: 50px;
+	background-color: #f4f8fa;
+	color: #3E2F26;
+	border-radius: 50%;
+	text-decoration: none;
+	font-size: 25px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 1000;
+}
+
+.back-to-top:hover {
+	background-color: #DCEBED;
+}
+
+/* Subwebsite About Me Page */
+/* About Me Page Theme */
+body.about-theme {
+	color: #4f1b1b;
+	background: #FFFFFF;
+}
+
+body.about-theme h1,
+body.about-theme h2,
+body.about-theme h3,
+body.about-theme h4,
+body.about-theme p {
+	color: #4f1b1b;
+}
+
+body.about-theme header {
+	background-color: #dbc09a;
+	background-image: url('images/airplane.jpg');
+	background-position: center 100%;
+}
+
+body.about-theme nav ul,
+body.about-theme footer {
+	background-color: #dbc09a;
+}
+
+body.about-theme nav ul li a {
+	color: #4f1b1b;
+}
+
+body.about-theme footer form input[type="submit"] {
+	background-color: #4f1b1b;
+}
+
+/* My Daily Life */
+.study-abroad-life {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 40px;
+	max-width: 1600px;
+	margin: 0 auto;
+}
+
+.daily-card {
+	background-color: #ffffff;
+	padding: 10px 10px 14px 10px;
+	margin: 0;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+	text-align: center;
+	transition: transform 0.2s ease;
+}
+
+.daily-card:hover {
+	transform: translateY(-4px);
+}
+
+.daily-card img {
+	width: 100%;
+	height: 185px;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 4px;
+	display: block;
+}
+
+.daily-card figcaption {
+	margin-top: 10px;
+	font-family: 'Caveat', Georgia, serif;
+	font-size: 21px;
+	font-weight: bold;
+	color: #4f1b1b;
+	line-height: 1.2;
+}
